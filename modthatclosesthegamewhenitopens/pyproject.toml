@@ -1,0 +1,11 @@
+[project]
+name = "modthatclosesthegamewhenitopens"
+version = "1.0.0"
+authors = [{ name = "Pyrex" }]
+description = "mod that closes the game when it opens"
+
+[tool.sdkmod]
+name = "modthatclosesthegamewhenitopens"
+license = {name = "MIT", url = "https://choosealicense.com/licenses/mit/" }
+download = ""
+version = "1.0.0"
