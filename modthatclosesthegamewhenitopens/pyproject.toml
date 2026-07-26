@@ -7,5 +7,5 @@ description = "mod that closes the game when it opens"
 [tool.sdkmod]
 name = "modthatclosesthegamewhenitopens"
 license = {name = "MIT", url = "https://choosealicense.com/licenses/mit/" }
-download = ""
+download = "https://github.com/PyrexBLJ/modthatclosesthegamewhenitopens-bl/raw/refs/heads/main/modthatclosesthegamewhenitopens/modthatclosesthegamewhenitopens.sdkmod"
 version = "1.0.0"
